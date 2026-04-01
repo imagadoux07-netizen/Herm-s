@@ -1,0 +1,11 @@
+.btn-blue {background-color: #EC7D24;
+	padding: 10px 15px;
+	border-radius: 4px;
+	color: white;
+	font-weight: bold;
+	font-family: Oswald;
+	padding-left: 20px;
+	margin-left: 20px auto;
+	display: inline-block;
+  transform: translateX(115px);
+}
